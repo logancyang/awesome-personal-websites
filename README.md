@@ -38,6 +38,8 @@ Note:
 
 [Bin Wang](https://www.binwang.me/about.html)
 
+[Bisha Underground](https://neocities.org)
+
 [Bomani Oseni McClendon](https://bomani.xyz/)
 
 [Cameron Raymond](https://cameronraymond.me/)
