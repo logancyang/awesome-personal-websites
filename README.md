@@ -14,6 +14,8 @@ Note:
 
 ----
 
+[Ahmed Saad](https://ahmedevsaad.com/en/): freelance web design, WordPress & WooCommerce
+
 [Alex West](https://www.alexwest.co/): entrepreneurship
 
 [Alexander Rush](http://rush-nlp.com/)
