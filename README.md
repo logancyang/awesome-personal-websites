@@ -186,6 +186,8 @@ Note:
 
 [Shanqing Cai](https://caisq.github.io/#top)
 
+[Siddharthan P](https://siddharthan.com): I build technical things @HackClub
+
 [Simone Keelah](https://www.simonekeelah.com/)
 
 [Soumith Chintala](https://soumith.ch/)
