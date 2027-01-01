@@ -56,6 +56,8 @@ Note:
 
 [Daniel Bourke](https://www.mrdbourke.com/)
 
+[Daniel Chen](https://www.gaoqiangq.cn): Independent developer / AI deployment engineer (FDE) in Nanjing, China; writes about practical AI adoption
+
 [David Ha aka @hardmaru](http://otoro.net/ml/)
 
 [Denny Britz WildML](http://www.wildml.com/)
